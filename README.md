@@ -1,7 +1,6 @@
 # expiry-engine
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-expiry-engine)](https://pypi.org/project/trysac-expiry-engine/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-expiry-engine)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u093-expiry-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u093-expiry-engine/actions/workflows/ci.yml)
 
 Track expirations by date, usage count or time after first use, generate reminders from rules and export them as RFC 5545 iCalendar.
@@ -12,10 +11,12 @@ Teams track expiring items such as certifications, licences, warranties or consu
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-expiry-engine
+pip install "git+https://github.com/Trysac/u093-expiry-engine"
 # or
-uv add trysac-expiry-engine
+uv add "git+https://github.com/Trysac/u093-expiry-engine"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
