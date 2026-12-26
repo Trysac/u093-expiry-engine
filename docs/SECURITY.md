@@ -14,7 +14,7 @@ Defended:
 
 Not defended:
 
-- **Supply chain**: a compromised dependency or CI action. Mitigation: no runtime dependencies, Dependabot updates, actions pinned to major versions, minimal workflow permissions.
+- **Supply chain**: a compromised dependency or CI action. Mitigation: no runtime dependencies, actions pinned to major versions, minimal workflow permissions.
 - **Leaked secrets**: tokens committed by mistake. Mitigation: `gitleaks` runs in the local gates and in CI; `.env` files are git-ignored.
 - **Calendar consumers**: the library does not sanitize content for the program that opens the `.ics` file.
 - **Resource use within limits**: an input close to the caps can still use substantial memory and time.
